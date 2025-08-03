@@ -1,0 +1,42 @@
+body {
+    background: linear-gradient(to top left, #ffe0f0, #ffe8cc);
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    text-align: center;
+    padding: 50px;
+    color: #333;
+  }
+  
+  .container {
+    max-width: 600px;
+    margin: auto;
+    background: #fff5f8;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(255, 182, 193, 0.5);
+  }
+  
+  h1 {
+    font-size: 2.5em;
+    color: #e91e63;
+  }
+  
+  button {
+    padding: 10px 20px;
+    font-size: 1em;
+    background: #ff69b4;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  button:hover {
+    background: #ff1493;
+  }
+  
+  .hidden {
+    display: none;
+    margin-top: 20px;
+  }
+  
